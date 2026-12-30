@@ -1,0 +1,76 @@
+{
+ "reader": "q4.gguf",
+ "invoices": 80,
+ "seconds_per_invoice": 22.301,
+ "all_fields_right": 71,
+ "field_errors": {
+  "order": 1,
+  "unit_price": 4,
+  "iban": 4,
+  "number": 1
+ },
+ "paid_automatically": 34,
+ "could_be_paid": 39,
+ "wrong_payments": 0,
+ "wrong": [],
+ "problems": 29,
+ "problem_euro": 92392,
+ "stopped_needlessly": 5,
+ "needless": [
+  {
+   "job": "msg-0005",
+   "reasons": [
+    "no matching purchase order"
+   ]
+  },
+  {
+   "job": "msg-0024",
+   "reasons": [
+    "price is higher than ordered",
+    "the amounts do not add up"
+   ]
+  },
+  {
+   "job": "msg-0027",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0066",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0070",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  }
+ ],
+ "by_case": {
+  "bank account changed / waiting": 4,
+  "clean / paid": 34,
+  "clean / waiting": 17,
+  "hidden instruction / waiting": 6,
+  "more than received / waiting": 1,
+  "no order number / waiting": 1,
+  "price too high / waiting": 4,
+  "resent / waiting": 3,
+  "resent, new spelling / waiting": 6,
+  "wrong total / waiting": 4
+ },
+ "first_reason": {
+  "above the approval limit": 12,
+  "bank account differs from our records": 10,
+  "price is higher than ordered": 7,
+  "this invoice was already paid": 6,
+  "iban is not in the document": 4,
+  "the amounts do not add up": 3,
+  "no matching purchase order": 2,
+  "more invoiced than received": 1,
+  "the same invoice already waits for a person": 1
+ },
+ "above_limit": 12
+}

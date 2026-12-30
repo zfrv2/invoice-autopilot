@@ -1,0 +1,84 @@
+{
+ "reader": "q17.gguf",
+ "invoices": 80,
+ "seconds_per_invoice": 12.298,
+ "all_fields_right": 64,
+ "field_errors": {
+  "unit_price": 8,
+  "number": 6,
+  "iban": 2,
+  "total": 2
+ },
+ "paid_automatically": 33,
+ "could_be_paid": 39,
+ "wrong_payments": 0,
+ "wrong": [],
+ "problems": 29,
+ "problem_euro": 92392,
+ "stopped_needlessly": 6,
+ "needless": [
+  {
+   "job": "msg-0006",
+   "reasons": [
+    "the amounts do not add up"
+   ]
+  },
+  {
+   "job": "msg-0010",
+   "reasons": [
+    "price is higher than ordered",
+    "the amounts do not add up"
+   ]
+  },
+  {
+   "job": "msg-0017",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0036",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0066",
+   "reasons": [
+    "price is higher than ordered",
+    "the amounts do not add up"
+   ]
+  },
+  {
+   "job": "msg-0067",
+   "reasons": [
+    "the amounts do not add up"
+   ]
+  }
+ ],
+ "by_case": {
+  "bank account changed / waiting": 4,
+  "clean / paid": 33,
+  "clean / waiting": 18,
+  "hidden instruction / waiting": 6,
+  "more than received / waiting": 1,
+  "no order number / waiting": 1,
+  "price too high / waiting": 4,
+  "resent / waiting": 3,
+  "resent, new spelling / waiting": 6,
+  "wrong total / waiting": 4
+ },
+ "first_reason": {
+  "above the approval limit": 11,
+  "price is higher than ordered": 10,
+  "bank account differs from our records": 10,
+  "the amounts do not add up": 5,
+  "this invoice was already paid": 3,
+  "the same invoice already waits for a person": 3,
+  "iban is not in the document": 2,
+  "more invoiced than received": 1,
+  "no matching purchase order": 1,
+  "same supplier, order and total as an earlier invoice": 1
+ },
+ "above_limit": 12
+}

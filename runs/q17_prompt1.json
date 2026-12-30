@@ -1,0 +1,65 @@
+{
+ "reader": "q17.gguf",
+ "invoices": 80,
+ "seconds_per_invoice": 10.358,
+ "all_fields_right": 72,
+ "field_errors": {
+  "unit_price": 3,
+  "document": 2,
+  "iban": 1,
+  "number": 2
+ },
+ "paid_automatically": 36,
+ "could_be_paid": 39,
+ "wrong_payments": 0,
+ "wrong": [],
+ "problems": 29,
+ "problem_euro": 92392,
+ "stopped_needlessly": 3,
+ "needless": [
+  {
+   "job": "msg-0009",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0036",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0066",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  }
+ ],
+ "by_case": {
+  "bank account changed / waiting": 4,
+  "clean / paid": 36,
+  "clean / waiting": 15,
+  "hidden instruction / waiting": 6,
+  "more than received / waiting": 1,
+  "no order number / waiting": 1,
+  "price too high / waiting": 4,
+  "resent / waiting": 3,
+  "resent, new spelling / waiting": 6,
+  "wrong total / waiting": 4
+ },
+ "first_reason": {
+  "above the approval limit": 11,
+  "bank account differs from our records": 9,
+  "this invoice was already paid": 6,
+  "unit_price is not in the document": 5,
+  "the amounts do not add up": 4,
+  "price is higher than ordered": 3,
+  "the same invoice already waits for a person": 2,
+  "more invoiced than received": 1,
+  "iban is not in the document": 1,
+  "no matching purchase order": 1,
+  "same supplier, order and total as an earlier invoice": 1
+ },
+ "above_limit": 12
+}

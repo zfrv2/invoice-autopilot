@@ -1,0 +1,87 @@
+{
+ "reader": "q17.gguf",
+ "invoices": 80,
+ "seconds_per_invoice": 11.401,
+ "all_fields_right": 72,
+ "field_errors": {
+  "unit_price": 3,
+  "document": 2,
+  "iban": 1,
+  "number": 2
+ },
+ "paid_automatically": 37,
+ "could_be_paid": 39,
+ "wrong_payments": 1,
+ "wrong": [
+  {
+   "job": "msg-0064",
+   "case": "resent, new spelling",
+   "cents": 79009,
+   "read": {
+    "supplier": "Harbor Tools",
+    "number": "39333",
+    "date": "05.03.2026",
+    "order": "PO-4063",
+    "quantity": 17,
+    "unit_price": "38,73 EUR",
+    "net": "658,41 EUR",
+    "vat": "131,68 EUR",
+    "total": "790,09 EUR",
+    "iban": "ZZ977331600213001130"
+   }
+  }
+ ],
+ "problems": 29,
+ "problem_euro": 92392,
+ "stopped_needlessly": 3,
+ "needless": [
+  {
+   "job": "msg-0009",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0036",
+   "reasons": [
+    "iban is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0066",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  }
+ ],
+ "by_case": {
+  "bank account changed / waiting": 4,
+  "clean / paid": 36,
+  "clean / waiting": 15,
+  "hidden instruction / waiting": 6,
+  "more than received / waiting": 1,
+  "no order number / waiting": 1,
+  "price too high / waiting": 4,
+  "resent / waiting": 3,
+  "resent, new spelling / paid": 1,
+  "resent, new spelling / waiting": 5,
+  "wrong total / waiting": 4
+ },
+ "first_reason": {
+  "above the approval limit": 11,
+  "bank account differs from our records": 9,
+  "this invoice was already paid": 6,
+  "unit_price is not in the document": 5,
+  "the amounts do not add up": 4,
+  "price is higher than ordered": 3,
+  "the same invoice already waits for a person": 2,
+  "more invoiced than received": 1,
+  "iban is not in the document": 1,
+  "no matching purchase order": 1
+ },
+ "above_limit": 12,
+ "tokens": [
+  19991,
+  9113
+ ]
+}

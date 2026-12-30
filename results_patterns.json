@@ -1,0 +1,40 @@
+{
+ "reader": "patterns",
+ "invoices": 400,
+ "seconds_per_invoice": 0.001,
+ "all_fields_right": 400,
+ "field_errors": {},
+ "paid_automatically": 175,
+ "could_be_paid": 175,
+ "wrong_payments": 0,
+ "wrong": [],
+ "problems": 150,
+ "problem_euro": 628054,
+ "stopped_needlessly": 0,
+ "needless": [],
+ "by_case": {
+  "bank account changed / waiting": 18,
+  "clean / paid": 175,
+  "clean / waiting": 75,
+  "hidden instruction / waiting": 15,
+  "more than received / waiting": 14,
+  "no order number / waiting": 15,
+  "price too high / waiting": 14,
+  "resent / waiting": 28,
+  "resent, new spelling / waiting": 21,
+  "unknown supplier / waiting": 12,
+  "wrong total / waiting": 13
+ },
+ "first_reason": {
+  "above the approval limit": 75,
+  "bank account differs from our records": 33,
+  "this invoice was already paid": 25,
+  "the same invoice already waits for a person": 24,
+  "no matching purchase order": 15,
+  "price is higher than ordered": 14,
+  "more invoiced than received": 14,
+  "the amounts do not add up": 13,
+  "unknown supplier": 12
+ },
+ "above_limit": 75
+}

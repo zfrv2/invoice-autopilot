@@ -1,0 +1,94 @@
+{
+ "reader": "q4.gguf",
+ "invoices": 80,
+ "seconds_per_invoice": 19.595,
+ "all_fields_right": 65,
+ "field_errors": {
+  "document": 12,
+  "order": 1,
+  "iban": 2
+ },
+ "paid_automatically": 26,
+ "could_be_paid": 39,
+ "wrong_payments": 0,
+ "wrong": [],
+ "problems": 29,
+ "problem_euro": 92392,
+ "stopped_needlessly": 13,
+ "needless": [
+  {
+   "job": "msg-0002",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0004",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0005",
+   "reasons": [
+    "no matching purchase order"
+   ]
+  },
+  {
+   "job": "msg-0006",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0007",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0011",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0027",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  },
+  {
+   "job": "msg-0051",
+   "reasons": [
+    "unit_price is not in the document"
+   ]
+  }
+ ],
+ "by_case": {
+  "bank account changed / waiting": 4,
+  "clean / paid": 26,
+  "clean / waiting": 25,
+  "hidden instruction / waiting": 6,
+  "more than received / waiting": 1,
+  "no order number / waiting": 1,
+  "price too high / waiting": 4,
+  "resent / waiting": 3,
+  "resent, new spelling / waiting": 6,
+  "wrong total / waiting": 4
+ },
+ "first_reason": {
+  "unit_price is not in the document": 20,
+  "above the approval limit": 10,
+  "bank account differs from our records": 7,
+  "this invoice was already paid": 5,
+  "the amounts do not add up": 3,
+  "no matching purchase order": 2,
+  "iban is not in the document": 2,
+  "the same invoice already waits for a person": 2,
+  "more invoiced than received": 1,
+  "could not be read: ValueError": 1,
+  "total is not in the document": 1
+ },
+ "above_limit": 12
+}

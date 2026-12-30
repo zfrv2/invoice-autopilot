@@ -1,0 +1,2 @@
+pytest==9.2.0
+llama_cpp_python==0.3.38
